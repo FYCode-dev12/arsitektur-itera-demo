@@ -5,3 +5,8 @@ body { padding-bottom: var(--demo); }
 #hero { height: calc(100dvh - var(--demo)); }
 @media (width >= 64rem) { body > aside { height: calc(100dvh - var(--demo)) !important; } }
 main.min-h-dvh, main .lg\:min-h-dvh { min-height: calc(100dvh - var(--demo)) !important; }
+@media (width < 64rem) {
+  :root { --demo: 1.75rem; }
+  .penanda-demo { font-size: 0.8125rem; padding: 0 0.5rem; }
+  .bar-bawah { bottom: calc(var(--demo) + 0.5rem) !important; }
+}
