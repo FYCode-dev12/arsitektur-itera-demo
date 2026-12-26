@@ -1,0 +1,7 @@
+/* Hanya untuk versi demo. */
+:root { --demo: 2.75rem; }
+body { padding-bottom: var(--demo); }
+.penanda-demo { position: fixed; inset: auto 0 0 0; z-index: 60; min-height: var(--demo); display: flex; align-items: center; justify-content: center; padding: 0.25rem 1rem; background: #a8481f; color: #fff; text-align: center; font-weight: 500; line-height: 1.2; }
+#hero { height: calc(100dvh - var(--demo)); }
+@media (width >= 64rem) { body > aside { height: calc(100dvh - var(--demo)) !important; } }
+main.min-h-dvh, main .lg\:min-h-dvh { min-height: calc(100dvh - var(--demo)) !important; }
