@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Laporan progres website Prodi Arsitektur ITERA</title>
+<link rel="icon" href="../assets/ikon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family:"Inter"; src:url(../assets/fonts/inter-latin-wght-normal.woff2) format("woff2"); font-weight:100 900; }
+@font-face { font-family:"Space Grotesk"; src:url(../assets/fonts/space-grotesk-latin-wght-normal.woff2) format("woff2"); font-weight:300 700; }
+section { box-sizing:border-box; padding:128px; background:#fbfaf7; color:#1c1c1c; font-family:'Inter', Arial, sans-serif; font-size:30px; line-height:1.45; }
+h1, h2, h3 { font-family:'Space Grotesk', Arial, sans-serif; font-weight:500; margin:0; letter-spacing:-0.02em; }
+h1 { font-size:112px; line-height:1; }
+h2 { font-size:72px; line-height:1.08; }
+h3 { font-size:40px; line-height:1.2; }
+p { margin:0; }
+.selang { background:#f1f0ed; }
+.kolom { display:flex; flex-direction:column; }
+.redup { color:#5a554e; }
+.kecil { font-size:24px; }
+.sampul-foto { position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover; }
+.sampul-logo { position:absolute; left:128px; top:88px; width:171px; height:150px; }
+.bidang-a { position:absolute; left:0; top:478px; width:1240px; height:380px; box-sizing:border-box; padding:76px 60px 0 128px; background:#fbfaf7; }
+.bidang-b { position:absolute; left:0; top:849px; width:1530px; height:231px; box-sizing:border-box; padding:34px 60px 0 128px; background:#fbfaf7; }
+.bidang-b .untuk { font-size:40px; line-height:1.3; }
+.bidang-b .tanggal { margin-top:12px; color:#5a554e; }
+.angka { display:flex; gap:64px; margin-top:84px; }
+.angka > div { flex:1; border-top:3px solid #1c1c1c; padding-top:28px; }
+.angka .besar { font-family:'Space Grotesk', Arial, sans-serif; font-size:176px; line-height:1; font-weight:500; color:#a8481f; }
+.angka .arti { margin-top:18px; }
+.minta { margin-top:104px; font-size:44px; line-height:1.35; }
+table { width:1664px; border-collapse:collapse; margin-top:48px; font-size:32px; line-height:1.35; }
+.rapat table { margin-top:40px; font-size:28px; }
+.rapat td { padding-top:15px; padding-bottom:15px; }
+th { text-align:left; font-weight:600; padding:0 32px 14px 0; border-bottom:3px solid #1c1c1c; }
+td { padding:19px 32px 19px 0; border-bottom:1px solid #d9d6d0; vertical-align:top; }
+td.nama { font-weight:600; width:380px; }
+.rapat td.nama { width:480px; }
+.panel-logo { position:absolute; left:0; top:0; width:760px; height:1080px; background:#1c1c1c; display:flex; align-items:center; justify-content:center; }
+.kanan { margin-left:760px; }
+.alasan { display:flex; flex-direction:column; gap:40px; margin-top:60px; }
+.alasan p { margin-top:8px; color:#5a554e; }
+.tampil { display:flex; gap:72px; margin-top:0; }
+.tampil .teks { width:432px; }
+.tampil .teks p { margin-top:32px; }
+.layar { border:1px solid #d9d6d0; box-sizing:border-box; object-fit:contain; background:#fbfaf7; }
+.dua { display:flex; gap:48px; margin-top:64px; }
+.dua > div { width:808px; }
+.dua h3 { margin-top:28px; }
+.dua p { margin-top:8px; color:#5a554e; }
+.hp { display:flex; gap:40px; }
+.banding { display:flex; gap:96px; margin-top:64px; }
+.banding > div { flex:1; }
+.banding h3 { padding-bottom:20px; border-bottom:3px solid #1c1c1c; }
+.banding ul { margin:28px 0 0; padding-left:34px; }
+.banding li { margin-bottom:18px; }
+.langkah { display:flex; gap:32px; margin-top:104px; }
+.langkah > div { flex:1; border-top:3px solid #1c1c1c; padding-top:28px; }
+.langkah .kini { border-top-color:#a8481f; }
+.langkah .no { font-family:'Space Grotesk', Arial, sans-serif; font-size:72px; line-height:1; font-weight:500; color:#a8481f; }
+.langkah h3 { margin-top:24px; }
+.langkah .isi { margin-top:16px; font-size:30px; color:#5a554e; }
+.terakota { background:#a8481f; color:#fbfaf7; }
+.tanya { display:flex; flex-direction:column; margin-top:48px; }
+.tanya > div { display:flex; gap:40px; border-top:1px solid #d99a7e; padding:29px 0; }
+.tanya .no { width:60px; font-family:'Space Grotesk', Arial, sans-serif; font-size:40px; line-height:1.2; }
+.tanya .soal { width:1540px; font-size:40px; line-height:1.2; }
+.terakota a { color:#fbfaf7; }
+
+/* Pemutar slide: layar mendatar satu per satu, HP tegak digulir. */
+body { margin:0; background:#1c1c1c; }
+.bingkai { position:relative; width:calc(1920px * var(--s, .5)); height:calc(1080px * var(--s, .5)); margin:0 auto 12px; overflow:hidden; }
+.bingkai > section { position:absolute; left:0; top:0; width:1920px; height:1080px; overflow:hidden; transform:scale(var(--s, .5)); transform-origin:0 0; }
+.satu { overflow:hidden; }
+.satu .bingkai { display:none; position:fixed; left:50%; top:50%; margin:0; translate:-50% -50%; }
+.satu .bingkai.aktif { display:block; }
+nav { display:none; }
+.satu nav { position:fixed; right:16px; bottom:16px; display:flex; align-items:center; background:#1c1c1c; color:#fbfaf7; font:500 16px/1 Inter, Arial, sans-serif; opacity:0; transition:opacity .2s; }
+.satu nav:hover, .satu nav:focus-within, .satu.gerak nav { opacity:1; }
+nav button { min-width:44px; min-height:44px; padding:0 14px; border:0; background:none; color:inherit; font:inherit; cursor:pointer; }
+nav button:hover { background:#a8481f; }
+:focus-visible { outline:3px solid #a8481f; outline-offset:-3px; }
+@media print {
+  @page { size:1920px 1080px; margin:0; }
+  body { background:none; --s:1 !important; overflow:visible; }
+  .bingkai, .satu .bingkai { display:block !important; position:relative; left:0; top:0; translate:none; width:1920px; height:1080px; margin:0; break-after:page; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+  .bingkai > section { transform:none; }
+  nav { display:none !important; }
+}
+</style>
+</head>
+<body>
+<main>
+<div class="bingkai">
+<section id="sampul" lang="id">
+<img class="sampul-foto" src="img/foto.jpg" alt="Foto contoh: bagian dalam bangunan dilihat ke atas">
+<img class="sampul-logo" src="img/logo-terang.svg" alt="Logo Arsitektur ITERA" style="width:171px;height:150px">
+<div class="bidang-a"><h1>Website Prodi<br>Arsitektur ITERA</h1></div>
+<div class="bidang-b"><p class="untuk">Laporan progres dan bahan asistensi untuk Pak Martin</p><p class="tanggal">26 Desember 2026</p></div>
+</section>
+</div>
+<div class="bingkai">
+<section id="ringkas" lang="id">
+<h2>Tampilan sudah jadi, sistemnya belum dibangun</h2>
+<div class="angka">
+<div><p class="besar">11</p><p class="arti">halaman publik, termasuk detail berita, KP, KKN, dan halaman 404</p></div>
+<div><p class="besar">4</p><p class="arti">layar admin: login, daftar berita, tulis berita, dan pengaturan</p></div>
+<div><p class="besar">4</p><p class="arti">ukuran layar yang sudah diuji, dari HP 360 px sampai desktop 1440 px</p></div>
+</div>
+<p class="minta">Yang kami perlukan sekarang: <b>persetujuan tampilan</b> dan <b>data resmi dari prodi</b>, supaya pengerjaan sistem bisa dimulai.</p>
+</section>
+</div>
+<div class="bingkai">
+<section id="menu" lang="id">
+<h2>Tujuh menu untuk semua pengunjung</h2>
+<table>
+<tr><th>Menu</th><th>Isi</th></tr>
+<tr><td class="nama">Home</td><td>Slideshow foto karya dan berita terbaru</td></tr>
+<tr><td class="nama">Profil Prodi</td><td>Visi misi, sejarah, kelompok keilmuan, dosen, laboran, struktur, akreditasi</td></tr>
+<tr><td class="nama">Fasilitas</td><td>Ruang, bengkel, unduhan surat</td></tr>
+<tr><td class="nama">Kemahasiswaan</td><td>Kurikulum, kalender dan jadwal, KP dan KKN, peraturan, himpunan, prestasi</td></tr>
+<tr><td class="nama">Alumni</td><td>Lowongan, tracer study, kuesioner pengguna lulusan</td></tr>
+<tr><td class="nama">Calon Mahasiswa</td><td>Penerimaan mahasiswa baru, keketatan, prospek karier</td></tr>
+<tr><td class="nama">Mutu</td><td>Akreditasi dan tracer study, datanya sama dengan di Profil Prodi dan Alumni</td></tr>
+</table>
+</section>
+</div>
+<div class="bingkai">
+<section id="desain" lang="id">
+<div class="panel-logo"><img class="" src="img/logo-terang.svg" alt="Logo Arsitektur ITERA" style="width:502px;height:440px"></div>
+<div class="kanan"><h2>Desain berangkat dari logo prodi</h2>
+<div class="alasan">
+<div><h3>Lengkung</h3><p>Bingkai foto dosen, laboran, dan pejabat mengikuti gerbang pada logo, “The Arch of Possibilities”.</p></div>
+<div><h3>Potongan denah</h3><p>Bidang putih memotong sudut foto, seperti ruang pada gambar denah.</p></div>
+<div><h3>Karya di depan</h3><p>Warna netral dengan satu aksen terakota, supaya foto karya dan studio yang menonjol.</p></div>
+</div></div>
+</section>
+</div>
+<div class="bingkai">
+<section id="home" lang="id">
+<div class="tampil"><div class="teks"><h2>Home</h2><p>Foto karya memenuhi layar dan berganti otomatis. Keterangan dan nama mahasiswa ikut berganti.</p><p>Pengunjung bisa menjeda atau memilih foto.</p><p>Berita terbaru muncul saat halaman digulir.</p></div>
+<img class="layar" src="img/home.jpg" alt="Tampilan Home: foto satu layar penuh dengan judul Program Studi Arsitektur ITERA di bidang putih" style="width:1160px;height:725px"></div>
+</section>
+</div>
+<div class="bingkai">
+<section id="profil" lang="id" class="selang">
+<h2>Profil Prodi</h2>
+<div class="dua"><div><img class="layar" src="img/visi.jpg" alt="Bagian visi di bidang terakota dan empat butir misi di sebelahnya" style="width:808px;height:505px"><h3>Visi dan misi satu layar penuh</h3><p>Visi di kiri, misi bernomor di kanan.</p></div>
+<div><img class="layar" src="img/dosen.jpg" alt="Daftar dosen empat kolom dengan bingkai foto lengkung" style="width:808px;height:505px"><h3>Dosen</h3><p>Klik foto untuk membuka profil, penelitian, dan email.</p></div></div>
+</section>
+</div>
+<div class="bingkai">
+<section id="fasilitas" lang="id">
+<h2>Fasilitas dan Kemahasiswaan</h2>
+<div class="dua"><div><img class="layar" src="img/ruang.jpg" alt="Bagian Ruang dengan foto besar dan judul yang memotong sudut foto" style="width:808px;height:505px"><h3>Ruang dan bengkel</h3><p>Foto dan kegunaannya, lengkap dengan unduhan surat.</p></div>
+<div><img class="layar" src="img/prestasi.jpg" alt="Bagian Prestasi dengan tiga foto berjajar" style="width:808px;height:505px"><h3>Prestasi mahasiswa</h3><p>Satu halaman dengan kurikulum, KP, dan KKN.</p></div></div>
+</section>
+</div>
+<div class="bingkai">
+<section id="hp" lang="id" class="selang">
+<div class="tampil"><div class="teks"><h2>Rapi di HP</h2><p>Kolom ditumpuk dan menu menjadi panel samping dengan submenu.</p><p>Tombol dibuat cukup besar untuk jari.</p></div>
+<div class="hp"><img class="layar" src="img/hp-home.jpg" alt="Home di layar HP" style="width:371px;height:760px"><img class="layar" src="img/hp-dosen.jpg" alt="Daftar dosen dua kolom di layar HP" style="width:371px;height:760px"><img class="layar" src="img/hp-menu.jpg" alt="Panel menu di layar HP dengan submenu Profil Prodi terbuka" style="width:371px;height:760px"></div></div>
+</section>
+</div>
+<div class="bingkai">
+<section id="admin" lang="id">
+<h2>Staf mengelola isi tanpa coding</h2>
+<div class="dua"><div><img class="layar" src="img/admin.jpg" alt="Daftar berita di panel admin dengan saringan status dan pencarian" style="width:808px;height:505px"><h3>Daftar berita</h3><p>Saring draf dan terbit, ubah, hapus, dan pulihkan.</p></div>
+<div><img class="layar" src="img/form.jpg" alt="Form tambah berita dengan kotak Terbitkan, tanggal, dan foto" style="width:808px;height:505px"><h3>Tulis berita</h3><p>Simpan draf, pratinjau, lalu terbitkan.</p></div></div>
+</section>
+</div>
+<div class="bingkai">
+<section id="status" lang="id">
+<h2>Yang sudah dan belum bisa dicoba</h2>
+<div class="banding"><div><h3>Sudah bisa dicoba di demo</h3><ul><li>Semua halaman publik dan menunya</li><li>Slideshow, detail dosen, dan tombol unduh</li><li>Saringan, pencarian, hapus, dan pulihkan berita (hanya di layar)</li></ul></div>
+<div><h3>Belum berfungsi</h3><ul><li>Login dan penyimpanan data</li><li>Modul admin selain Berita dan Pengaturan</li><li>Uji di HP asli, Safari, dan Firefox</li></ul></div></div>
+<p class="minta">Semua nama, angka, dokumen, dan kontak masih <b>data contoh</b>. Foto bangunannya juga <b>bukan foto ITERA</b>.</p>
+</section>
+</div>
+<div class="bingkai">
+<section id="data" lang="id" class="rapat">
+<h2>Data yang kami perlukan dari prodi</h2>
+<table>
+<tr><th>Data</th><th>Dipakai di</th></tr>
+<tr><td class="nama">Logo asli dan izin pakai</td><td>Semua halaman</td></tr>
+<tr><td class="nama">Foto studio, karya, dan gedung</td><td>Home, Fasilitas, Prestasi</td></tr>
+<tr><td class="nama">Visi, misi, dan sejarah</td><td>Profil Prodi</td></tr>
+<tr><td class="nama">Data dosen, laboran, pejabat</td><td>Profil Prodi, dengan persetujuan pemilik data dan fotonya</td></tr>
+<tr><td class="nama">Sertifikat akreditasi</td><td>Profil Prodi dan Mutu</td></tr>
+<tr><td class="nama">Kurikulum, RPS, dan dokumen</td><td>Kemahasiswaan dan Fasilitas</td></tr>
+<tr><td class="nama">PMB, keketatan, prospek karier</td><td>Calon Mahasiswa, dengan sumber datanya</td></tr>
+<tr><td class="nama">Alamat, kontak, dan email resmi</td><td>Footer semua halaman</td></tr>
+</table>
+</section>
+</div>
+<div class="bingkai">
+<section id="teknologi" lang="id">
+<h2>Teknologi dan hosting</h2>
+<table>
+<tr><th>Bagian</th><th>Pilihan dan alasannya</th></tr>
+<tr><td class="nama">Aplikasi</td><td>Go, hasilnya satu program yang ringan untuk server kecil</td></tr>
+<tr><td class="nama">Database</td><td>PostgreSQL, karena data dosen, kelompok keilmuan, dan struktur saling terhubung</td></tr>
+<tr><td class="nama">Panel admin</td><td>Dibuat sendiri, sesuai kebutuhan staf dan berbahasa Indonesia</td></tr>
+<tr><td class="nama">Hosting</td><td>VPS sewaan dengan HTTPS dan cadangan data harian</td></tr>
+</table>
+<p class="minta">Belum diputuskan: penyedia VPS dan pembayarannya, domain kampus, serta penanggung jawab server setelah rilis.</p>
+</section>
+</div>
+<div class="bingkai">
+<section id="rencana" lang="id" class="selang">
+<h2>Target rilis akhir Januari 2027</h2>
+<div class="langkah">
+<div class="kini"><p class="no">1</p><h3>Asistensi</h3><p class="isi">Persetujuan tampilan dan revisi. Kita ada di sini.</p></div>
+<div><p class="no">2</p><h3>Fondasi</h3><p class="isi">Aplikasi, database, login, dan pengaturan.</p></div>
+<div><p class="no">3</p><h3>Modul isi</h3><p class="isi">Berita, profil, dokumen, kurikulum, dan lainnya.</p></div>
+<div><p class="no">4</p><h3>Data resmi</h3><p class="isi">Isi dari prodi masuk, panduan admin dibuat.</p></div>
+<div><p class="no">5</p><h3>Rilis</h3><p class="isi">Uji menyeluruh, pasang di server, dan cadangan data.</p></div>
+</div>
+<p class="minta">Supaya rilis tepat waktu, data resmi perlu mulai dikumpulkan sekarang.</p>
+</section>
+</div>
+<div class="bingkai">
+<section id="keputusan" lang="id" class="terakota">
+<h2>Lima keputusan yang kami minta</h2>
+<div class="tanya">
+<div><p class="no">1</p><p class="soal">Apakah tampilan ini disetujui, atau ada yang perlu direvisi?</p></div>
+<div><p class="no">2</p><p class="soal">Bolehkah logo prodi dipakai, dan siapa yang menyimpan berkas aslinya?</p></div>
+<div><p class="no">3</p><p class="soal">Form KP dan KKN cukup diunduh, atau perlu diisi online?</p></div>
+<div><p class="no">4</p><p class="soal">Berita cukup di Home, atau perlu halaman daftar sendiri?</p></div>
+<div><p class="no">5</p><p class="soal">Siapa narahubung prodi untuk data, foto, dan server?</p></div>
+</div>
+<p style="margin-top:44px">Demo: <a target="_blank" rel="noopener noreferrer" href="https://fycode-dev12.github.io/arsitektur-itera-demo/">fycode-dev12.github.io/arsitektur-itera-demo</a></p>
+</section>
+</div>
+</main>
+<nav aria-label="Navigasi slide"><button type="button" id="mundur">Sebelumnya</button><span id="nomor" role="status"></span><button type="button" id="maju">Berikutnya</button><button type="button" id="penuh">Layar penuh</button></nav>
+<script>
+const B = document.body, F = [...document.querySelectorAll(".bingkai")];
+const dariHash = () => Math.min(F.length, Math.max(1, parseInt(location.hash.slice(1)) || 1)) - 1;
+let i = dariHash(), jam, sentuh;
+function ke(n) {
+  i = Math.min(F.length - 1, Math.max(0, n));
+  F.forEach((f, k) => f.classList.toggle("aktif", k === i));
+  document.getElementById("nomor").textContent = `${i + 1} / ${F.length}`;
+  if (B.classList.contains("satu")) history.replaceState(null, "", "#" + (i + 1));
+}
+function ukur() {
+  const satu = innerWidth > innerHeight;
+  B.classList.toggle("satu", satu);
+  B.style.setProperty("--s", satu ? Math.min(innerWidth / 1920, innerHeight / 1080) : document.documentElement.clientWidth / 1920);
+}
+function tampilNav() {
+  B.classList.add("gerak"); clearTimeout(jam);
+  jam = setTimeout(() => B.classList.remove("gerak"), 2000);
+}
+const penuh = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.();
+addEventListener("resize", ukur);
+addEventListener("hashchange", () => ke(dariHash()));
+addEventListener("mousemove", tampilNav);
+addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || !B.classList.contains("satu")) return;
+  if (e.key === " " && e.target.closest("button, a")) return;
+  const t = { ArrowRight: i + 1, PageDown: i + 1, " ": i + 1, ArrowLeft: i - 1, PageUp: i - 1, Home: 0, End: F.length - 1 }[e.key];
+  if (t !== undefined) { e.preventDefault(); ke(t); }
+  if (e.key === "f") penuh();
+});
+addEventListener("touchstart", (e) => { sentuh = e.touches[0].clientX; tampilNav(); }, { passive: true });
+addEventListener("touchend", (e) => {
+  const d = e.changedTouches[0].clientX - sentuh;
+  if (B.classList.contains("satu") && Math.abs(d) > 50) ke(i + (d < 0 ? 1 : -1));
+});
+mundur.onclick = () => ke(i - 1); maju.onclick = () => ke(i + 1); document.getElementById("penuh").onclick = penuh;
+ukur(); ke(i); tampilNav();
+</script>
+</body>
+</html>
